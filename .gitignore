@@ -70,9 +70,6 @@ coverage.xml
 site/
 __pypackages__/
 
-# Prevent local-only project artifacts from being checked in
-cashflow_analysis.py
-finance_cashflow_analysis.ipynb
-
-# End of file
->>>>>>> c26a36f (Fix debt and net worth calculation integrity)
+# Private financial data and generated reports
+/data/
+/reports/
